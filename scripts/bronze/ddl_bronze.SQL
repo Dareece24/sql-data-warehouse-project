@@ -1,4 +1,5 @@
 /*
+DDL Script for Bronze Layer
 Script purpose :
    This script creates tables in the 'bronze' schema 
    */
