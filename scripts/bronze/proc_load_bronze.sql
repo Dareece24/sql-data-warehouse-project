@@ -4,6 +4,8 @@ Script Purpose :
 It perfomes the following procedure:
 - Truncates the bronze tables before loading data
 - Uses BULK INSERT command to laod data from csv files to bronze tables.
+
+Execution example: EXEC bronze.load_bronze;
   */
 
 EXEC bronze.load_bronze
