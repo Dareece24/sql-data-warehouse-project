@@ -1,3 +1,19 @@
+/*
+
+Stored Procedures for Silver Layer (Bronze--> Silver)
+
+Script Purpose: Performs ETL(Extract, Transform and Load) process to populate the 'silver' schema tables from the 'bronze' schema
+
+Actions Performed:
+- Truncates silver tables
+- Inserts transformed and cleansed data from Bronze into Silver tables.
+
+Execution example : EXEC silver.load_silver
+
+
+*/
+
+
 USE DataWarehouse;
 GO
 
